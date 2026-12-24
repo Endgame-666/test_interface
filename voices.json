@@ -1,0 +1,434 @@
+[
+  {
+    "id": 2,
+    "slug": "shrek",
+    "name": "Шрек",
+    "about": "Огр из мультфильма «Шрек»",
+    "color": "#A9C934",
+    "ink": "#222D08",
+    "type": {
+      "size": 0.2635,
+      "stretch": 151,
+      "weight": 1000
+    },
+    "seconds": 9.9,
+    "wave": "1bb37ed58eb49dd9bddf5ad653cedbaaeb4564320000000000000000000575cd57f902efb32fddf968ded733b999cebb8238ade534991bea621005cc97e979433ce86774100008d63835dda6100bb6337aba50079bd43cedda81078ab47b533353100",
+    "rvc": {
+      "model": "Шрек",
+      "edge_voice": "ru-RU-DmitryNeural-Male",
+      "speed": 0,
+      "transpose": 3.5,
+      "method": "rmvpe",
+      "index_rate": 1,
+      "protect": 0
+    }
+  },
+  {
+    "id": 8,
+    "slug": "geralt",
+    "name": "Геральт",
+    "about": "Ведьмак из «Дикой Охоты»",
+    "color": "#2A2826",
+    "ink": "#E7B23E",
+    "type": {
+      "size": 0.2001,
+      "stretch": 136,
+      "weight": 967
+    },
+    "seconds": 18.5,
+    "wave": "15457aefa2000cd56e949ba41000000000000000000058adca4587720449dc666ccc72179de69a74100123cddb6beda41001681296228bca624bd776310002ab48ca9ab1279bc7aca3331000000000000000000048acccc923c4acdc345bcc851100009cec37e943acd7adda8c66bd626b88766565ad615410000000000000000000288abd62972ba2b9aa22b9e8bbdd518cc54bcb56aa9536bb95008b4ab75ed930000387ac629a1083696cbceef8c98baa41498145872100",
+    "rvc": {
+      "model": "Геральт",
+      "edge_voice": "ru-RU-DmitryNeural-Male",
+      "speed": 0,
+      "transpose": -2,
+      "method": "rmvpe",
+      "index_rate": 0,
+      "protect": 0
+    }
+  },
+  {
+    "id": 16,
+    "slug": "luntik",
+    "name": "Лунтик",
+    "about": "Малыш с Луны",
+    "color": "#B98AE8",
+    "ink": "#2C0C4E",
+    "type": {
+      "size": 0.2084,
+      "stretch": 151,
+      "weight": 1000
+    },
+    "seconds": 4.0,
+    "wave": "09b6431000001a812287610005bc828d81551383551afb6774000001ab9b999856854856741011000",
+    "rvc": {
+      "model": "Лунтик",
+      "edge_voice": "ru-RU-SvetlanaNeural-Female",
+      "speed": 10,
+      "transpose": 3,
+      "method": "rmvpe",
+      "index_rate": 0,
+      "protect": 0.5
+    }
+  },
+  {
+    "id": 6,
+    "slug": "donald",
+    "name": "Дональд Дак",
+    "about": "Вспыльчивый селезень Disney",
+    "color": "#1E3A8A",
+    "ink": "#FFC928",
+    "type": {
+      "size": 0.2009,
+      "stretch": 57,
+      "weight": 791
+    },
+    "seconds": 5.8,
+    "wave": "15aa99ec9507ad9288bb32a414a94dc3b39903aad5acada5687389328510009dcabaed7fd99ab395bc7960000acc4ceccb3929a8399ca59722000",
+    "rvc": {
+      "model": "ДональдДак",
+      "edge_voice": "ru-RU-DmitryNeural-Male",
+      "speed": 0,
+      "transpose": 10,
+      "method": "rmvpe",
+      "index_rate": 1,
+      "protect": 0.5
+    }
+  },
+  {
+    "id": 4,
+    "slug": "mabel",
+    "name": "Мейбл",
+    "about": "Близняшка из «Гравити Фолз»",
+    "color": "#FF7FB8",
+    "ink": "#5A0B3A",
+    "type": {
+      "size": 0.2235,
+      "stretch": 151,
+      "weight": 1000
+    },
+    "seconds": 11.5,
+    "wave": "0efba99eeedba8631000002b63cee7953b501ab20848695771458835665763233310000000000000000000031de3aadb54cfaa72a57c614216724ba30021a9bbcb23931cc747301549a30010006a1a698d9764326ea1a8647c9323875325921214c8899998238a841175b6079641158411100",
+    "rvc": {
+      "model": "Мейбл",
+      "edge_voice": "ru-RU-SvetlanaNeural-Female",
+      "speed": 0,
+      "transpose": 14,
+      "method": "rmvpe",
+      "index_rate": 0,
+      "protect": 0.5
+    }
+  },
+  {
+    "id": 1,
+    "slug": "pudge",
+    "name": "Pudge",
+    "about": "Мясник из Dota 2",
+    "color": "#E58F7B",
+    "ink": "#3A0F0C",
+    "type": {
+      "size": 0.2389,
+      "stretch": 151,
+      "weight": 1000
+    },
+    "seconds": 2.6,
+    "wave": "135ba9dca99accfb738a829ca79cedebacbdabacbbb96314100",
+    "rvc": {
+      "model": "Пудж",
+      "edge_voice": "ru-RU-DmitryNeural-Male",
+      "speed": -10,
+      "transpose": -8,
+      "method": "rmvpe",
+      "index_rate": 0,
+      "protect": 0
+    }
+  },
+  {
+    "id": 19,
+    "slug": "shadow_fiend",
+    "name": "Shadow Fiend",
+    "about": "Собиратель душ из Dota 2",
+    "color": "#170607",
+    "ink": "#FF4B33",
+    "type": {
+      "size": 0.2001,
+      "stretch": 54,
+      "weight": 783
+    },
+    "seconds": 3.6,
+    "wave": "1136cdcedeebbfef899ffefcdda9bcb86beec4475432229ddcdddb57eeeb63347a7521110",
+    "rvc": {
+      "model": "СФ",
+      "edge_voice": "ru-RU-DmitryNeural-Male",
+      "speed": -20,
+      "transpose": -3,
+      "method": "rmvpe",
+      "index_rate": 1,
+      "protect": 0
+    }
+  },
+  {
+    "id": 7,
+    "slug": "krosh",
+    "name": "Крош",
+    "about": "Кролик из «Смешариков»",
+    "color": "#7FD6EE",
+    "ink": "#0B3550",
+    "type": {
+      "size": 0.262,
+      "stretch": 151,
+      "weight": 1000
+    },
+    "seconds": 8.4,
+    "wave": "0cd368646967a669421047bacaa923b8379556314310000984dfc72725a6568720009bb9699436938937b83486a95353007b42c9665419943638ac8446310003da3665597d94531000179b922569689748744100",
+    "rvc": {
+      "model": "Крош",
+      "edge_voice": "ru-RU-DmitryNeural-Male",
+      "speed": 20,
+      "transpose": 14,
+      "method": "rmvpe",
+      "index_rate": 0.23,
+      "protect": 0
+    }
+  },
+  {
+    "id": 12,
+    "slug": "baba_zina",
+    "name": "Баба Зина",
+    "about": "Бабушка из Atomic Heart",
+    "color": "#B9BE8A",
+    "ink": "#2E3318",
+    "type": {
+      "size": 0.2003,
+      "stretch": 94,
+      "weight": 873
+    },
+    "seconds": 7.9,
+    "wave": "12bfaa8416eda999a95100292c91cc93a20a98559b6249502879730762112ba6103557b68654442000000000000000000008b3219b9d55ea28958ce868d85ba9969950670597678877675474111000",
+    "rvc": {
+      "model": "Баба Зина",
+      "edge_voice": "ru-RU-SvetlanaNeural-Female",
+      "speed": 0,
+      "transpose": 1,
+      "method": "rmvpe",
+      "index_rate": 1,
+      "protect": 0
+    }
+  },
+  {
+    "id": 17,
+    "slug": "nolik",
+    "name": "Нолик",
+    "about": "Младший из «Фиксиков»",
+    "color": "#2F5FE0",
+    "ink": "#E2F2FF",
+    "type": {
+      "size": 0.2392,
+      "stretch": 151,
+      "weight": 1000
+    },
+    "seconds": 7.7,
+    "wave": "1aceecf91321100ab65caaa446eed6c8214522b888865db659ac611879cbb886100011276111721641000000000000000000009ccda233a669ea11116a8813d924e758945289964877312631000",
+    "rvc": {
+      "model": "Нолик",
+      "edge_voice": "ru-RU-SvetlanaNeural-Female",
+      "speed": 0,
+      "transpose": 16,
+      "method": "rmvpe",
+      "index_rate": 0,
+      "protect": 0.33
+    }
+  },
+  {
+    "id": 15,
+    "slug": "kopatych",
+    "name": "Копатыч",
+    "about": "Огородник из «Смешариков»",
+    "color": "#F59A23",
+    "ink": "#4A1D04",
+    "type": {
+      "size": 0.2006,
+      "stretch": 117,
+      "weight": 924
+    },
+    "seconds": 3.8,
+    "wave": "0208878a8dba30279f88827a44c92a8203ab669a3545b84620000744877bab99921865543000",
+    "rvc": {
+      "model": "Копатыч",
+      "edge_voice": "ru-RU-DmitryNeural-Male",
+      "speed": 10,
+      "transpose": 0,
+      "method": "rmvpe",
+      "index_rate": 0,
+      "protect": 0
+    }
+  },
+  {
+    "id": 20,
+    "slug": "jinx",
+    "name": "Джинкс",
+    "about": "Подрывница из «Аркейна»",
+    "color": "#2B1742",
+    "ink": "#FF6FB5",
+    "type": {
+      "size": 0.2004,
+      "stretch": 136,
+      "weight": 967
+    },
+    "seconds": 7.7,
+    "wave": "066de88fa8d9ab5100230a47826ab77998a385286894104a52100000000000000000008ca69d67a435b4adb7711111000000000000000000035eb66a8abb214ab978626a52517679894011100",
+    "rvc": {
+      "model": "Джинкс",
+      "edge_voice": "ru-RU-SvetlanaNeural-Female",
+      "speed": 0,
+      "transpose": 5,
+      "method": "rmvpe",
+      "index_rate": 0,
+      "protect": 0.5
+    }
+  },
+  {
+    "id": 5,
+    "slug": "upvote",
+    "name": "Апвоут",
+    "about": "Диктор ютуб-канала «Апвоут»",
+    "color": "#F1F1EF",
+    "ink": "#141414",
+    "type": {
+      "size": 0.2092,
+      "stretch": 151,
+      "weight": 1000
+    },
+    "seconds": 7.3,
+    "wave": "166bc7971393bdf49352cbc3862bb39784c9a96d86861000482aad3885ca318a989a925a955abb619aaba82b965320000000000000009836b48dd55d3984ac533c39abb52a6211100",
+    "rvc": {
+      "model": "Апвоут",
+      "edge_voice": "ru-RU-DmitryNeural-Male",
+      "speed": 30,
+      "transpose": 3,
+      "method": "rmvpe",
+      "index_rate": 0,
+      "protect": 0
+    }
+  },
+  {
+    "id": 18,
+    "slug": "eren",
+    "name": "Эрен Йегер",
+    "about": "Герой «Атаки титанов»",
+    "color": "#47583A",
+    "ink": "#EFE3C6",
+    "type": {
+      "size": 0.2003,
+      "stretch": 79,
+      "weight": 840
+    },
+    "seconds": 5.8,
+    "wave": "178cb68d39bed7fb5d540aa1db8ab2279a952000099eeab76ba69ebadafa259b376413879a6530002abb738adbb97723a63b74218b9c6653100",
+    "rvc": {
+      "model": "Эрен Йегер новый",
+      "edge_voice": "ru-RU-DmitryNeural-Male",
+      "speed": 0,
+      "transpose": 1,
+      "method": "rmvpe",
+      "index_rate": 1,
+      "protect": 0
+    }
+  },
+  {
+    "id": 13,
+    "slug": "mrbeast",
+    "name": "Mr.Beast",
+    "about": "Ютубер, раздающий миллионы",
+    "color": "#35C6F4",
+    "ink": "#14123A",
+    "type": {
+      "size": 0.2009,
+      "stretch": 115,
+      "weight": 920
+    },
+    "seconds": 10.9,
+    "wave": "178ca37a26935ea9cb615b9acba887b76bc957c5499a7263526510000558a23c911bbb9acd9982100668ea47ba715a22ac614874b9421000000000000000000048889bbaadd89417a189ca5d9238ca6663110000000000000000000ac6694adeffa18db9aa5667129b46411000",
+    "rvc": {
+      "model": "МистерБист",
+      "edge_voice": "ru-RU-DmitryNeural-Male",
+      "speed": 0,
+      "transpose": 5,
+      "method": "rmvpe",
+      "index_rate": 1,
+      "protect": 0
+    }
+  },
+  {
+    "id": 3,
+    "slug": "dipper",
+    "name": "Диппер",
+    "about": "Сыщик из «Гравити Фолз»",
+    "color": "#1F5E8C",
+    "ink": "#F6ECD6",
+    "type": {
+      "size": 0.2015,
+      "stretch": 151,
+      "weight": 1000
+    },
+    "seconds": 7.1,
+    "wave": "09aaaca3b9ab44c8372000000000000000993816b83db16b1bcd77955a710049caaa32611ba6a83510000000000000048b31dc9fa116db1104c44f8782d737a813b437a9a4200",
+    "rvc": {
+      "model": "Диппер",
+      "edge_voice": "ru-RU-DmitryNeural-Male",
+      "speed": 0,
+      "transpose": 8,
+      "method": "rmvpe",
+      "index_rate": 1,
+      "protect": 0.33
+    }
+  },
+  {
+    "id": 11,
+    "slug": "pangolier",
+    "name": "Pangolier",
+    "about": "Фехтовальщик из Dota 2",
+    "color": "#6A2C73",
+    "ink": "#FFB97A",
+    "type": {
+      "size": 0.2005,
+      "stretch": 109,
+      "weight": 907
+    },
+    "seconds": 4.0,
+    "wave": "0794acfdb57cdddbb72147beb547ba57cb9337ce92572000242ebee9add62741bedda6962531100",
+    "rvc": {
+      "model": "Панго",
+      "edge_voice": "ru-RU-DmitryNeural-Male",
+      "speed": 0,
+      "transpose": 0,
+      "method": "rmvpe",
+      "index_rate": 0,
+      "protect": 0
+    }
+  },
+  {
+    "id": 9,
+    "slug": "urgant",
+    "name": "Ургант",
+    "about": "Ведущий «Вечернего Урганта»",
+    "color": "#136F6A",
+    "ink": "#F7F3E6",
+    "type": {
+      "size": 0.2179,
+      "stretch": 151,
+      "weight": 1000
+    },
+    "seconds": 10.3,
+    "wave": "076be88cb6cfddde8b7ccca410000000000000000009b3867c9cc66ca49bc46ddc40a85a328baba376411000000000000000003789cb4bbec66dba29ac926a95a89abb3107c9a4589bacb7155100000000000000001567855ccb31d7a85c7cb515538855a5100",
+    "rvc": {
+      "model": "ИванУргант",
+      "edge_voice": "ru-RU-DmitryNeural-Male",
+      "speed": 10,
+      "transpose": 1.5,
+      "method": "rmvpe",
+      "index_rate": 0,
+      "protect": 0
+    }
+  }
+]

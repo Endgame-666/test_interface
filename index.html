@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>NotMyVoice: выбор голоса</title>
+    <meta name="description" content="Послушай голоса героев и выбери, кто озвучит твоё сообщение в Telegram.">
+    <link rel="icon" href="favicon.png" type="image/png">
+    <link rel="preload" href="fonts/RobotoFlex-Display.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/styles.css?v=2">
+    <!-- Копия официального скрипта Telegram: приложение откроется, даже если telegram.org недоступен -->
+    <script src="js/telegram-web-app.js" defer></script>
+    <script src="js/app.js?v=2" defer></script>
+</head>
+<body>
+    <h1 class="hint">Нажми на имя, чтобы услышать голос</h1>
+    <main class="cast" id="cast"></main>
+    <footer class="footer">Голоса сгенерированы нейросетью. Это пародия, а не записи самих героев.</footer>
+    <a class="cta" id="cta" href="https://t.me/voice_changer_6_bot" hidden>Озвучить в Telegram</a>
+
+    <template id="voice-template">
+        <article class="voice">
+            <button class="voice__name" type="button" aria-expanded="false">
+                <svg class="voice__mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21 3.6 12.7a5.6 5.6 0 0 1 0-8 5.7 5.7 0 0 1 8 0l.4.4.4-.4a5.7 5.7 0 0 1 8 0 5.6 5.6 0 0 1 0 8z"/></svg>
+            </button>
+            <div class="voice__more">
+                <div class="voice__body">
+                    <p class="voice__about" aria-live="polite"></p>
+                    <button class="voice__like" type="button" aria-pressed="false" aria-label="В избранное">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21 3.6 12.7a5.6 5.6 0 0 1 0-8 5.7 5.7 0 0 1 8 0l.4.4.4-.4a5.7 5.7 0 0 1 8 0 5.6 5.6 0 0 1 0 8z"/></svg>
+                    </button>
+                    <button class="voice__play" type="button" aria-label="Слушать">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path class="icon-play" d="M7 4.2v15.6a.8.8 0 0 0 1.2.7l12.6-7.8a.8.8 0 0 0 0-1.4L8.2 3.5A.8.8 0 0 0 7 4.2z"/><path class="icon-pause" d="M6 4h4.4v16H6zM13.6 4H18v16h-4.4z"/></svg>
+                    </button>
+                    <div class="wave">
+                        <input class="wave__seek" type="range" min="0" max="100" step="1" value="0" aria-label="Перемотка примера">
+                        <div class="wave__bars" aria-hidden="true"></div>
+                    </div>
+                    <span class="voice__time"></span>
+                </div>
+            </div>
+        </article>
+    </template>
+    <noscript><p class="hint">Чтобы выбрать голос, включи JavaScript.</p></noscript>
+</body>
+</html>
